@@ -18,5 +18,5 @@
     @endforelse
     </tbody>
 </table></div>
-{{ $players->links('pagination::simple-default') }}
+{{ $players->links() }}
 @endsection

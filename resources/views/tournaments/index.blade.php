@@ -19,5 +19,5 @@
         <p class="muted">Турниры не найдены.</p>
     @endforelse
 </div>
-{{ $tournaments->links('pagination::simple-default') }}
+{{ $tournaments->links() }}
 @endsection
